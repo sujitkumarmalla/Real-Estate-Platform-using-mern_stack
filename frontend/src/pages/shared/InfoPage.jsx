@@ -5,7 +5,8 @@ import API_URL from '../../config';
 import Navbar from '../../components/common/Navbar';
 import Footer from '../../components/common/Footer';
 import { contactStyles as c } from '../../assets/dummyStyles';
-import { HiPhone, HiMail, HiLocationMarker, HiCheckCircle } from 'react-icons/hi';
+import { HiPhone, HiMail, HiLocationMarker, HiCheckCircle, HiShieldCheck } from 'react-icons/hi';
+import PrismSpotlight from '../../components/common/PrismSpotlight';
 import toast from 'react-hot-toast';
 
 const InfoPage = () => {
@@ -76,6 +77,7 @@ const InfoPage = () => {
                     <li><strong>Innovation:</strong> Continuously building AI-driven matching and smart communications.</li>
                     <li><strong>Customer Focus:</strong> 24/7 service alerts and zero commission bypass options.</li>
                 </ul>
+                <PrismSpotlight compact />
             </div>
         );
     } else if (path === '/faq') {

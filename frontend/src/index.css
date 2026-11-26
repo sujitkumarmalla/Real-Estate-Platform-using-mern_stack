@@ -286,3 +286,21 @@
         transform: rotate(360deg);
     }
 }
+
+.heart-trail-particle {
+    transform: translate(-50%, -50%) scale(1);
+    animation: heartFloat 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    will-change: transform, opacity;
+}
+
+@keyframes heartFloat {
+    0% {
+        opacity: 0.95;
+        transform: translate(-50%, -50%) scale(0.95) rotate(0deg);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(calc(-50% + var(--heart-dx, 0px)), calc(-50% + var(--heart-dy, -24px))) scale(0.35) rotate(var(--heart-rot, 15deg));
+    }
+}

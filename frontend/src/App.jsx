@@ -34,6 +34,8 @@ import AdminChatManagement from './pages/admin/AdminChatManagement';
 
 import ProtectedRoute from './components/ProtectedRoute';
 import AICalculatorBot from './components/common/AICalculatorBot';
+import HeartCursor from './components/common/HeartCursor';
+import Watermark from './components/common/Watermark';
 
 import { Toaster } from 'react-hot-toast';
 
@@ -91,6 +93,8 @@ function App() {
       <Route path="*" element={<div>404 - Not Found</div>} />
     </Routes>
     <AICalculatorBot />
+    <Watermark />
+    <HeartCursor />
     </>
   );
 }
