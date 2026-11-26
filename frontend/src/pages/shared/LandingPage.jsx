@@ -10,7 +10,6 @@ import banner from "../../assets/bannerimage.png"
 import heroBg from "../../assets/hero_bg.jpg"
 import PropertyCard from '../../components/PropertyCard'
 import Footer from '../../components/common/Footer'
-import PrismSpotlight from '../../components/common/PrismSpotlight'
 import toast from 'react-hot-toast'
 
 const LandingPage = () => {
@@ -446,8 +445,6 @@ const LandingPage = () => {
                 </div>
             </div>
          </section>
-
-        <PrismSpotlight />
 
         <Footer />
     </div>

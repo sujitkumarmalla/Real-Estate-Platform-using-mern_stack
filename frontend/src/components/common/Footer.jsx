@@ -38,20 +38,10 @@ const Footer = () => {
                         <p className={s.brandDesc}>
                             The most advanced real estate search platform owned by Mr. Sujit Kumar Malla. Find your dream home with ease and confidence.
                         </p>
-                        <div className={`${s.socialIcons} flex-wrap items-center`}>
-                            <a href="https://www.facebook.com/share/1H53tpfg5K/" target="_blank" rel="noopener noreferrer" className={s.socialIcon} title="Facebook"><FaFacebook /></a>
-                            <a href="https://x.com/sujitsonu18" target="_blank" rel="noopener noreferrer" className={s.socialIcon} title="Twitter / X"><FaTwitter /></a>
-                            <a href="https://www.instagram.com/_.hey._.sonu?igsh=dDNkY2RlNm93OGR4" target="_blank" rel="noopener noreferrer" className={s.socialIcon} title="Sujit Instagram (@_.hey._.sonu)"><FaInstagram /></a>
-                            <a
-                                href="https://www.instagram.com/_.mr._.bikash._63/?hl=en"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-bg-alt text-text-main text-xs font-bold transition-all duration-300 hover:-translate-y-1 hover:bg-primary hover:text-white"
-                                title="Bikash Instagram (@_.mr._.bikash._63)"
-                            >
-                                <FaInstagram />
-                                <span>Bikash</span>
-                            </a>
+                        <div className={s.socialIcons}>
+                            <a href="https://www.facebook.com/share/1H53tpfg5K/" target="_blank" rel="noopener noreferrer" className={s.socialIcon}><FaFacebook /></a>
+                            <a href="https://x.com/sujitsonu18" target="_blank" rel="noopener noreferrer" className={s.socialIcon}><FaTwitter /></a>
+                            <a href="https://www.instagram.com/_.hey._.sonu?igsh=dDNkY2RlNm93OGR4" target="_blank" rel="noopener noreferrer" className={s.socialIcon}><FaInstagram /></a>
                         </div>
                     </div>
 
